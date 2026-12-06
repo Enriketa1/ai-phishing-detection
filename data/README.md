@@ -1,0 +1,2 @@
+# Dataset
+No dataset is bundled. Obtain a licensed public phishing email corpus with both legitimate and phishing examples. Convert to CSV columns `text,label` (0 legitimate, 1 phishing). Record source, version, license, collection dates and label mapping. Do not commit raw emails or personal information. Exact duplicate removal is implemented; near-duplicate, campaign and temporal leakage checks remain future work.
