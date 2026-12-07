@@ -4,7 +4,9 @@
 
 Enriketa Hoxha | Independent research | December 2026
 
-**Author-approved research draft — not peer reviewed.**
+**Published preprint — not peer reviewed.**
+
+Zenodo (December 6, 2026), version 1.0: [10.5281/zenodo.24910901](https://doi.org/10.5281/zenodo.24910901)
 
 [Read the paper (PDF)](phishing_revised_preprint.pdf) · [Manuscript](phishing_revised_manuscript.md) · [Publication status](reports/PUBLICATION_STATUS.md)
 
