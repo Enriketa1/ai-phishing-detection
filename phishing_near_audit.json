@@ -1,0 +1,30 @@
+[
+  {
+    "held_out": "CEAS_08",
+    "train_after_exact": 35034,
+    "test": 38963,
+    "additional_train_matches": 0,
+    "test_matches": 0
+  },
+  {
+    "held_out": "Enron",
+    "train_after_exact": 44574,
+    "test": 29423,
+    "additional_train_matches": 33,
+    "test_matches": 32
+  },
+  {
+    "held_out": "Ling",
+    "train_after_exact": 71138,
+    "test": 2859,
+    "additional_train_matches": 0,
+    "test_matches": 0
+  },
+  {
+    "held_out": "Nazario_5",
+    "train_after_exact": 70947,
+    "test": 3050,
+    "additional_train_matches": 37,
+    "test_matches": 37
+  }
+]
